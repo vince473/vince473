@@ -1,5 +1,10 @@
 # Vince Carol
 
+
+https://github.com/user-attachments/assets/8e034932-52c2-4162-8f90-058f69f55580
+
+
+
 **Founder, Vince Carol and Associates (VCA).** I build software with AI and ship it live, from a real problem to real users.
 
 **AI without the gatekeeping.** I build the software and the systems it runs on, and I teach how AI really works.
